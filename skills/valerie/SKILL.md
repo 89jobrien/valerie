@@ -67,7 +67,7 @@ shell: sh | nu
 configured: YYYY-MM-DD
 ```
 
-If no — skip setup and assume `backend: doob`, `shell: nu`. Remind the user they can
+If no — skip setup and assume `backend: doob`, `shell: sh`. Remind the user they can
 run setup later.
 
 After setup, read the config and use the chosen backend for all commands in this session.
